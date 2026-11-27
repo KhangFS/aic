@@ -48,7 +48,7 @@ def parse_frame_info(file_path):
         "timestamp": timestamp
     }
 
-# =========================================================================
+# =======================================================================
 # GIAI ĐOẠN 2: Lọc nhanh bằng OCR (PaddleOCR) & Object (YOLO) ──► Top 50
 # =========================================================================
 def run_stage2_filter(stage1_results, query_text, top_k=50):
